@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/ayushprasad07/DSA/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/ayushprasad07/DSA/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/ayushprasad07/DSA/tree/master/0053-maximum-subarray) |
+| [0064-minimum-path-sum](https://github.com/ayushprasad07/DSA/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/ayushprasad07/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ayushprasad07/DSA/tree/master/0090-subsets-ii) |
 | [0152-maximum-product-subarray](https://github.com/ayushprasad07/DSA/tree/master/0152-maximum-product-subarray) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/ayushprasad07/DSA/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/ayushprasad07/DSA/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/ayushprasad07/DSA/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/ayushprasad07/DSA/tree/master/0070-climbing-stairs) |
 | [0097-interleaving-string](https://github.com/ayushprasad07/DSA/tree/master/0097-interleaving-string) |
 | [0152-maximum-product-subarray](https://github.com/ayushprasad07/DSA/tree/master/0152-maximum-product-subarray) |
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/ayushprasad07/DSA/tree/master/0037-sudoku-solver) |
+| [0064-minimum-path-sum](https://github.com/ayushprasad07/DSA/tree/master/0064-minimum-path-sum) |
 ## Dancing Links
 |  |
 | ------- |
