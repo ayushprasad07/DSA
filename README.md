@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/ayushprasad07/DSA/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/ayushprasad07/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/ayushprasad07/DSA/tree/master/0090-subsets-ii) |
+| [0120-triangle](https://github.com/ayushprasad07/DSA/tree/master/0120-triangle) |
 | [0152-maximum-product-subarray](https://github.com/ayushprasad07/DSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/ayushprasad07/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ayushprasad07/DSA/tree/master/0213-house-robber-ii) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/ayushprasad07/DSA/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/ayushprasad07/DSA/tree/master/0070-climbing-stairs) |
 | [0097-interleaving-string](https://github.com/ayushprasad07/DSA/tree/master/0097-interleaving-string) |
+| [0120-triangle](https://github.com/ayushprasad07/DSA/tree/master/0120-triangle) |
 | [0152-maximum-product-subarray](https://github.com/ayushprasad07/DSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/ayushprasad07/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ayushprasad07/DSA/tree/master/0213-house-robber-ii) |
