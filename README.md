@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0403-frog-jump](https://github.com/ayushprasad07/DSA/tree/master/0403-frog-jump) |
 | [0561-array-partition](https://github.com/ayushprasad07/DSA/tree/master/0561-array-partition) |
 | [0624-maximum-distance-in-arrays](https://github.com/ayushprasad07/DSA/tree/master/0624-maximum-distance-in-arrays) |
+| [0931-minimum-falling-path-sum](https://github.com/ayushprasad07/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [1929-concatenation-of-array](https://github.com/ayushprasad07/DSA/tree/master/1929-concatenation-of-array) |
 | [2248-intersection-of-multiple-arrays](https://github.com/ayushprasad07/DSA/tree/master/2248-intersection-of-multiple-arrays) |
 ## Greedy
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/ayushprasad07/DSA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ayushprasad07/DSA/tree/master/0213-house-robber-ii) |
 | [0403-frog-jump](https://github.com/ayushprasad07/DSA/tree/master/0403-frog-jump) |
+| [0931-minimum-falling-path-sum](https://github.com/ayushprasad07/DSA/tree/master/0931-minimum-falling-path-sum) |
 ## String Matching
 |  |
 | ------- |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/ayushprasad07/DSA/tree/master/0037-sudoku-solver) |
 | [0064-minimum-path-sum](https://github.com/ayushprasad07/DSA/tree/master/0064-minimum-path-sum) |
+| [0931-minimum-falling-path-sum](https://github.com/ayushprasad07/DSA/tree/master/0931-minimum-falling-path-sum) |
 ## Dancing Links
 |  |
 | ------- |
